@@ -1,7 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\shalu\\Industry Connect\\Mars2\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2264F4B-E0B0-4AF9-B356-ECE9222429BC}|MARSCOMPETITION.csproj|c:\\users\\shalu\\industry connect\\mars2\\tests\\certificationtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2264F4B-E0B0-4AF9-B356-ECE9222429BC}|MARSCOMPETITION.csproj|solutionrelative:tests\\certificationtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +14,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CertificationTest.cs",
+              "DocumentMoniker": "C:\\Users\\shalu\\Industry Connect\\Mars2\\Tests\\CertificationTest.cs",
+              "RelativeDocumentMoniker": "Tests\\CertificationTest.cs",
+              "ToolTip": "C:\\Users\\shalu\\Industry Connect\\Mars2\\Tests\\CertificationTest.cs",
+              "RelativeToolTip": "Tests\\CertificationTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:17:46.319Z",
+              "EditorCaption": ""
             }
           ]
         }

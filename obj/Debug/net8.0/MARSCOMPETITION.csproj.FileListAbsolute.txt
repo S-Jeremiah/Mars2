@@ -227,3 +227,10 @@ C:\Users\shalu\Industry Connect\Mars2\obj\Debug\net8.0\refint\MARSCOMPETITION.dl
 C:\Users\shalu\Industry Connect\Mars2\obj\Debug\net8.0\MARSCOMPETITION.pdb
 C:\Users\shalu\Industry Connect\Mars2\obj\Debug\net8.0\MARSCOMPETITION.genruntimeconfig.cache
 C:\Users\shalu\Industry Connect\Mars2\obj\Debug\net8.0\ref\MARSCOMPETITION.dll
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\AddCertification.json
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\AddEducation.json
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\DeleteCertification.json
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\DeleteEducation.json
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\EditCertification.json
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\EditEducationData.json
+C:\Users\shalu\Industry Connect\Mars2\bin\Debug\net8.0\TestData\LoginData.json
