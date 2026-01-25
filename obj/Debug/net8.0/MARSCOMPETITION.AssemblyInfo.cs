@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MARSCOMPETITION")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+466acfcd0b3d93375103792feb107563f59f3f91")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e12e470435255663719daaa778d5030d7dc1d6dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("MARSCOMPETITION")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MARSCOMPETITION")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
